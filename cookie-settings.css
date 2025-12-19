@@ -1,0 +1,60 @@
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: whitesmoke;
+    padding: 10px 0px 0px 10px;
+}
+
+.privacy-policy-head,
+.privacy-body {
+    padding: 10px 0px 0px 10px;
+    width: 400px;
+}
+
+.privacy-policy {
+    font-weight: 700;
+    font-size: 25px;
+}
+
+.date {
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.privacy-intro {
+    margin-top: 15px;
+}
+
+.privacy-intro2 {
+    margin-top: 15px;
+}
+
+.numbers {
+    font-weight: 600;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.personal-information {
+    font-weight: 600;
+    margin-top: 15px;
+}
+
+.personal-information-body {
+    margin-top: 15px;
+}
+
+.personal-information-property {
+    margin-top: 15px;
+    padding-left: 10px;
+    line-height: 25px;
+}
